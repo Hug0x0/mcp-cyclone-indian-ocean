@@ -46,5 +46,13 @@
     "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hug0x0/mcp-cyclone-indian-ocean.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Hug0x0/mcp-cyclone-indian-ocean/issues"
+  },
+  "homepage": "https://github.com/Hug0x0/mcp-cyclone-indian-ocean#readme"
 }
