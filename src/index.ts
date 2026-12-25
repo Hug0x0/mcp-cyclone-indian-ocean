@@ -3,6 +3,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { z } from 'zod';
+import { VERSION } from './version.js';
 import { ALERT_LEVELS, findAlertLevel } from './alerts.js';
 import { COMMUNES, nearestCommunes } from './communes.js';
 import {
@@ -16,7 +17,7 @@ import { errorResult, htmlToText, jsonResult } from './utils.js';
 
 const server = new McpServer({
   name: 'mcp-cyclone-indian-ocean',
-  version: '0.1.0',
+  version: VERSION,
 });
 
 server.tool(

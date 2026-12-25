@@ -1,3 +1,4 @@
+import { VERSION } from './version.js';
 import { SourceLink } from './types.js';
 import { absoluteUrl, htmlToText, normalizeWhitespace } from './utils.js';
 
@@ -12,7 +13,7 @@ export const SOURCES = {
   meteoFranceApi: 'https://portail-api.meteofrance.fr/',
 };
 
-const USER_AGENT = 'mcp-cyclone-indian-ocean/0.1 (+https://github.com/Hug0x0/mcp-cyclone-indian-ocean)';
+const USER_AGENT = `mcp-cyclone-indian-ocean/${VERSION} (+https://github.com/Hug0x0/mcp-cyclone-indian-ocean)`;
 
 export async function fetchText(url: string): Promise<string> {
   const controller = new AbortController();

@@ -5,7 +5,7 @@
   "mcpServers": {
     "cyclone-indian-ocean": {
       "command": "npx",
-      "args": ["mcp-cyclone-indian-ocean"]
+      "args": ["-y", "mcp-cyclone-indian-ocean"]
     }
   }
 }

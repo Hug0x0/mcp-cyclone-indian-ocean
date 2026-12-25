@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Hug0x0/mcp-cyclone-indian-ocean",
+  "title": "Indian Ocean Cyclones",
+  "description": "South-West Indian Ocean cyclones: advisories, alert levels, archives and commune exposure.",
+  "repository": {
+    "url": "https://github.com/Hug0x0/mcp-cyclone-indian-ocean",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-cyclone-indian-ocean",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "METEOFRANCE_API_TOKEN",
+          "description": "Optional Meteo-France API token",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
