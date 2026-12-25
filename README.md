@@ -18,6 +18,14 @@ It is designed for Réunion, Mayotte, Madagascar, Mauritius, the Mozambique Chan
 
 ## Install
 
+Requires Node.js 20+.
+
+```bash
+claude mcp add cyclone-indian-ocean -- npx -y mcp-cyclone-indian-ocean
+```
+
+From source:
+
 ```bash
 npm install
 npm run build
@@ -32,7 +40,7 @@ npm run dev
   "mcpServers": {
     "cyclone-indian-ocean": {
       "command": "npx",
-      "args": ["mcp-cyclone-indian-ocean"]
+      "args": ["-y", "mcp-cyclone-indian-ocean"]
     }
   }
 }
