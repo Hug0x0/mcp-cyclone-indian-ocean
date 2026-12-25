@@ -1,6 +1,6 @@
 {
   "name": "mcp-cyclone-indian-ocean",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.Hug0x0/mcp-cyclone-indian-ocean",
   "description": "MCP server for South-West Indian Ocean cyclone advisories, alerts, archives, and commune-level risk helpers.",
   "type": "module",
